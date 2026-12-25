@@ -12,5 +12,5 @@ git clone --depth=1 -b js https://github.com/sirpdboy/luci-app-poweroffdevice op
 # git clone --depth=1 -b main https://github.com/nikkinikki-org/OpenWrt-nikki openwrt/package/luci-app-nikki
 
 # 主题
-# git clone --depth=1 -b js https://github.com/kenzok78/luci-theme-design openwrt/package/feeds/luci/luci-theme-design
+# git clone --depth=1 -b main https://github.com/mrjoechen/luci-theme-carbon openwrt/package/feeds/luci/luci-theme-carbon
 
